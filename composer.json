@@ -19,7 +19,7 @@
         "laravel/sanctum": "^4.5.0",
         "laravel/tinker": "^3.2.0",
         "plesk/ext-laravel-integration": "^7.0",
-        "propaganistas/laravel-phone": "^6.1.0",
+        "propaganistas/laravel-phone": "^6.1.1",
         "pusher/pusher-php-server": "^7.3.0",
         "spatie/image": "^3.9.10",
         "spatie/laravel-permission": "^7.4.2",
@@ -36,7 +36,7 @@
         "laravel/sail": "^1.71.0",
         "mockery/mockery": "^1.6.15",
         "nunomaduro/collision": "^8.9.6",
-        "phpunit/phpunit": "^13.4.8"
+        "phpunit/phpunit": "^13.5.1"
     },
     "autoload": {
         "psr-4": {
